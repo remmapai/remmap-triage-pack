@@ -1,0 +1,2 @@
+tcp   LISTEN 0 128 127.0.0.1:5432 0.0.0.0:* users:(("postgres",pid=1012,fd=5))
+tcp   LISTEN 0 128 0.0.0.0:443 0.0.0.0:* users:(("nginx",pid=842,fd=6))

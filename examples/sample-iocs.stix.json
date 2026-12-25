@@ -1,0 +1,27 @@
+{
+  "type": "bundle",
+  "id": "bundle--00000000-0000-4000-8000-000000000001",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00000000-0000-4000-8000-000000000002",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '198.51.100.42']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00000000-0000-4000-8000-000000000003",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'c2.example.invalid']"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00000000-0000-4000-8000-000000000004",
+      "pattern_type": "stix",
+      "pattern": "[url:value = 'https://c2.example.invalid/stage.sh']"
+    }
+  ]
+}

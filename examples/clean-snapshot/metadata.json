@@ -1,0 +1,6 @@
+{
+  "host": "app-node-01.example.invalid",
+  "os": "Ubuntu 24.04 LTS",
+  "collected_utc": "2026-12-25T15:00:00Z",
+  "collector": "read-only-triage-collector"
+}

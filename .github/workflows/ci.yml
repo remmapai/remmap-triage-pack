@@ -1,0 +1,35 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+      - name: CLI smoke check
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m remmap_triage_pack --version
+          python -m remmap_triage_pack list-rules
+          python -m remmap_triage_pack checklist linux --format markdown
+          python -m remmap_triage_pack analyze examples/clean-snapshot --fail-on warning
+          python -m remmap_triage_pack analyze examples/suspicious-snapshot --ioc examples/sample-iocs.stix.json --format sarif --fail-on none --output triage.sarif
+          python -c "import json; d=json.load(open('triage.sarif')); assert d['version']=='2.1.0'"

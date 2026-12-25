@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "remmap-triage-pack"
+version = "0.1.0"
+description = "Safe, 100% read-only first-responder cyber triage checklists and offline incident snapshot & IOC verifier for Linux, macOS, and Windows."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "RemMap", email = "contact@remmap.com" }]
+keywords = [
+  "incident-response",
+  "dfir",
+  "triage",
+  "ioc",
+  "stix",
+  "read-only",
+  "forensics",
+  "sarif",
+  "mcp",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://remmap.com/tools"
+Repository = "https://github.com/remmapai/remmap-triage-pack"
+Issues = "https://github.com/remmapai/remmap-triage-pack/issues"
+
+[project.scripts]
+remmap-triage-pack = "remmap_triage_pack.cli:main"
+remmap-triage-pack-mcp = "remmap_triage_pack.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

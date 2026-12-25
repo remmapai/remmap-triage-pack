@@ -1,0 +1,2 @@
+root 1 0.0 0.1 /sbin/init
+www-data 842 0.0 0.4 /usr/sbin/nginx -g daemon off;

