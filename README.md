@@ -16,7 +16,15 @@ Safe, **100% read-only** first-responder cyber triage checklists and offline inc
 ## Quick start
 
 ```bash
+# PyPI
 pip install remmap-triage-pack
+
+# Homebrew (macOS / Linux)
+brew install remmapai/tap/remmap-triage-pack
+
+# Scoop (Windows)
+scoop bucket add remmap https://github.com/remmapai/scoop-bucket
+scoop install remmap/remmap-triage-pack
 
 # Analyze an exported incident snapshot directory with a STIX 2.1 IOC bundle
 remmap-triage-pack analyze ./examples/suspicious-snapshot --ioc ./examples/sample-iocs.stix.json
@@ -37,3 +45,6 @@ remmap-triage-pack --mcp
 ## License
 
 MIT — see [LICENSE](LICENSE). Built by [RemMap](https://remmap.com/tools).
+
+- Maintainer: RemMap (`contact@remmap.com`)
+- Tools: https://remmap.com/tools
