@@ -1,3 +1,8 @@
+> **Archived — Consolidated into Flagship [`remmapai/remmap`](https://github.com/remmapai/remmap) (`v0.14.0+`)**
+>
+> All rules, detection logic, and capabilities from `remmap-triage-pack` are now built directly into the unified modular [`remmap`](https://github.com/remmapai/remmap) CLI and MCP server via `remmap triage (runtime module)`.
+> Install once: `pip install remmap` or `brew install remmapai/tap/remmap`.
+
 # remmap-triage-pack
 
 Safe, **100% read-only** first-responder cyber triage checklists and offline incident snapshot & IOC verifier for Linux, macOS, Windows, and cloud/container environments.
